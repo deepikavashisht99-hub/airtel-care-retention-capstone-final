@@ -1,0 +1,6 @@
+test_id,description,statistic,df,p_value,decision
+T1,one-sample t: H0 mean resolution_hours is 24 hours (two-sided),7.30,3491,3.4391931805542524e-13,reject_H0
+T2,two-sample t: H0 weekday mean equals weekend mean,-1.34,3490,0.17990432259572073,fail_to_reject_H0
+T3,paired t: H0 mean(hours_before - hours_after) is 0,4.82,29,4.194968268798847e-05,reject_H0
+T4,one-way ANOVA: H0 equal mean resolution in four metro cities,12.38,3,4.9639262232253955e-08,reject_H0
+T5,chi-square: H0 channel mix independent of metro city,42.39,6,1.53930138850566e-07,reject_H0

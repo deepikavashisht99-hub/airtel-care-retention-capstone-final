@@ -1,0 +1,14 @@
+{
+  "oof_roc_auc": 0.872682917515462,
+  "threshold": 0.3,
+  "rows_per_band": {
+    "High": 352,
+    "Medium": 260,
+    "Low": 1776
+  },
+  "churn_rate_per_band": {
+    "High": 0.5625,
+    "Medium": 0.19230769230769232,
+    "Low": 0.046734234234234236
+  }
+}

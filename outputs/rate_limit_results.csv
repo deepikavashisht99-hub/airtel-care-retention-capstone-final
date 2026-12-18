@@ -1,0 +1,17 @@
+index,timestamp,allowed
+0,0,True
+1,1,True
+2,2,True
+3,3,True
+4,4,True
+5,5,True
+6,6,True
+7,7,True
+8,8,True
+9,9,True
+10,10,False
+11,11,False
+12,59,False
+13,60,True
+14,61,True
+15,70,True

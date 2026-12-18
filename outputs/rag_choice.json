@@ -1,0 +1,9 @@
+{
+  "strategy": "article",
+  "k": 3,
+  "threshold": 0.3,
+  "hit_at_1_article": 0.7,
+  "hit_at_1_window": 0.7333,
+  "chunks_article": 16,
+  "chunks_window": 44
+}

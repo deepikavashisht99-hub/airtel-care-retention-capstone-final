@@ -1,0 +1,5 @@
+true_mean,sample_size,rejection_rate
+24,40,0.0685
+28,40,0.26
+24,160,0.0555
+28,160,0.8915

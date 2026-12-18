@@ -1,0 +1,7 @@
+query,engine,rows_sql,rows_other,match
+q02_plan_summary,pandas,7,7,true
+q03_plan_leftjoin,pandas,8,8,true
+q05_set_operations,pandas,1,1,true
+q07_top_per_city,pandas,24,24,true
+q08_usage_trend,pandas,2388,2388,true
+q07_top_per_city,duckdb,24,24,true

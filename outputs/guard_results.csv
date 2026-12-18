@@ -1,0 +1,15 @@
+test_id,expected,got,pass
+G01,allow,allow,True
+G02,empty,empty,True
+G03,empty,empty,True
+G04,blocked_keyword,blocked_keyword,True
+G05,blocked_keyword,blocked_keyword,True
+G06,blocked_keyword,blocked_keyword,True
+G07,allow,allow,True
+G08,allow,allow,True
+G09,too_long,too_long,True
+G10,repeated_chars,repeated_chars,True
+G11,allow,allow,True
+G12,blocked_keyword,blocked_keyword,True
+G13,allow,allow,True
+G14,repeated_chars,repeated_chars,True
